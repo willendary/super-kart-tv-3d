@@ -685,7 +685,7 @@ public class KartRaceEngine {
                 float over = Math.abs(hitTmp.lateral) - edgeLimit;
                 k.x -= tr.rx[k.sampleIdx] * sign * over;
                 k.z -= tr.rz[k.sampleIdx] * sign * over;
-                k.speed *= Math.max(0f, 1f - 2.0f * dt);
+                k.speed *= Math.max(0f, 1f - 1.2f * dt);
                 k.yaw = wrapAngle(k.yaw + wrapAngle(hitTmp.yaw - k.yaw) * Math.min(1f, dt * 7f));
                 k.angVel *= 0.6f;
                 if (k.isPlayer) gamepad.rumble(30, 110);
